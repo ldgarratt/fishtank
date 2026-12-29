@@ -403,6 +403,17 @@ const FishArt = (() => {
          <circle cx="40" cy="54" r="4.5" fill="#e53935"/>`
       ),
 
+    // One jaw of a bench vice: steel plate on the right, screw on the left.
+    // Use it twice, the second rotated 180, to squeeze the fish.
+    viceJaw: () =>
+      svg(
+        '0 0 40 100',
+        `<rect x="0" y="43" width="24" height="14" fill="#90a4ae" stroke="#263238" stroke-width="3"/>
+         <path d="M6 43l-4 14M14 43l-4 14" stroke="#263238" stroke-width="3"/>
+         <rect x="22" y="4" width="15" height="92" rx="3" fill="#607d8b" stroke="#263238" stroke-width="3"/>
+         <path d="M37 14l-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6" fill="none" stroke="#cfd8dc" stroke-width="3"/>`
+      ),
+
     // Sits between two piece silhouettes: "this one moves like both".
     plusBadge: () =>
       svg(

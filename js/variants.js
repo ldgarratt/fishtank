@@ -574,12 +574,12 @@ const VARIANTS = {
     emoji: '🗜️',
     tagline: 'White starts on the 4th and 5th ranks. Black can barely breathe.',
     description:
-      'Normal chess rules, but White\'s whole army starts up the board: pawns ' +
-      'on the 5th rank and pieces on the 4th. White is always the advanced ' +
-      'side, so pick White to do the cramping or Black to suffer it.',
+      'Normal chess, except White\'s whole army starts up the board (pawns on ' +
+      'the 5th rank, pieces on the 4th), leaving Black barely any room. Play ' +
+      'White to attack with all that space, or Black to try to break out.',
     baseElo: ELO_MAX,
     demo: [['♙d6', '3190', ''], ['♘c6', '3190', ''], ['♙f6', '3190', '']],
-    art: { anim: 'shake', props: [['pieceRook', 58, 40, 24, -10], ['pieceKnight', 76, 46, 24, 10], ['sweat', 40, 68, 12, -20]] },
+    art: { anim: 'shake', props: [['viceJaw', 14, 62, 20, 0], ['viceJaw', 78, 62, 20, 180], ['sweat', 46, 58, 11, -20]] },
     // Unlike the odds bots, the position does not depend on your colour.
     // Read the FEN from rank 8 down: Black is at home, rank 6 is a thin gap,
     // White fills ranks 5 and 4, and ranks 1-3 are empty. One rank higher
