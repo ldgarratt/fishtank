@@ -1109,7 +1109,7 @@ console.log('Variant ordering');
   // variants that change the rules of the game itself.
   const TAIL = [
     'queenlessfish', 'rooklessfish', 'knightlessfish', 'bishoplessfish',
-    'threecheckfish', 'dragonfish', 'armyfish', 'dragonlessfish',
+    'crampfish', 'threecheckfish', 'dragonfish', 'armyfish', 'dragonlessfish',
   ];
   assert(ids.slice(-TAIL.length).join() === TAIL.join(),
     'the list ends with the odds bots then the rule-changing ones (' +

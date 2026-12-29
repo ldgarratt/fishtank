@@ -568,6 +568,26 @@ const VARIANTS = {
     startFen: oddsFen('b'),
   },
 
+  crampfish: {
+    id: 'crampfish',
+    name: 'CrampFish',
+    emoji: '🗜️',
+    tagline: 'White starts on the 4th and 5th ranks. Black can barely breathe.',
+    description:
+      'Normal chess rules, but White\'s whole army starts up the board: pawns ' +
+      'on the 5th rank and pieces on the 4th. White is always the advanced ' +
+      'side, so pick White to do the cramping or Black to suffer it.',
+    baseElo: ELO_MAX,
+    demo: [['♙d6', '3190', ''], ['♘c6', '3190', ''], ['♙f6', '3190', '']],
+    art: { anim: 'shake', props: [['pieceRook', 58, 40, 24, -10], ['pieceKnight', 76, 46, 24, 10], ['sweat', 40, 68, 12, -20]] },
+    // Unlike the odds bots, the position does not depend on your colour.
+    // Read the FEN from rank 8 down: Black is at home, rank 6 is a thin gap,
+    // White fills ranks 5 and 4, and ranks 1-3 are empty. One rank higher
+    // would let White mate on move one (exf7#). White cannot castle (its king and
+    // rooks are not on their home squares), so only Black keeps those rights.
+    startFen: () => 'rnbqkbnr/pppppppp/8/PPPPPPPP/RNBQKBNR/8/8/8 w kq - 0 1',
+  },
+
   threecheckfish: {
     id: 'threecheckfish',
     name: 'ThreeCheckFish',

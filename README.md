@@ -29,6 +29,7 @@ installs. The app just adjusts the engine's strength settings between moves.
 | **RooklessFish** | Full strength, but **starts without a rook** (and the castling right on that side). |
 | **KnightlessFish** | Full strength, but **starts without a knight**. The gentlest odds. |
 | **BishoplessFish** | Full strength, but **starts without a bishop**, leaving it half the board. |
+| **CrampFish** | Normal rules, but **White starts on the 4th and 5th ranks**. Black is squashed from move one. |
 | **ThreeCheckFish** | Fixed 2200 Elo, but **three-check rules: first side to give three checks wins.** It doesn't know the rule. |
 | **DragonFish** | **Amazon chess** (beta): the queen is replaced by a dragon, which moves like a queen *and* a knight. Pawns promote to a dragon, rook, bishop or knight. Rules by Fairy-Stockfish. |
 | **ArmyFish** | **Your knights are chancellors and your bishops are archbishops**; the engine gets a normal army. |
