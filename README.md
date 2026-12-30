@@ -35,6 +35,8 @@ installs. The app just adjusts the engine's strength settings between moves.
 | **ArmyFish** | **Your knights are chancellors and your bishops are archbishops**; the engine gets a normal army. |
 | **DragonlessFish** | It plays **without a dragon**; your queen moves like a queen *and* a knight, its queen does not. |
 
+On any board, right-drag draws an arrow and right-click circles a square (Shift/Ctrl red, Alt blue, both yellow). Left-click clears them.
+
 ## Play it
 
 **Online:** [ldgarratt.github.io/fishtank](https://ldgarratt.github.io/fishtank/)

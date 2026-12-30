@@ -1,5 +1,5 @@
 /* FishTank — main app: board UI, game loop, variant wiring. */
-/* global Chess, VARIANTS, randomMoveProbability, ELO_MIN, ELO_MAX, ELO_FLOOR, SillyEngine, SoundBox, DragonMode, Analysis, FishArt, MaiaEngine, movetimeForElo */
+/* global Chess, VARIANTS, randomMoveProbability, ELO_MIN, ELO_MAX, ELO_FLOOR, SillyEngine, SoundBox, DragonMode, Analysis, FishArt, MaiaEngine, movetimeForElo, BoardDraw */
 
 (() => {
   // cburnett SVG pieces (CC BY-SA 3.0) — same look locally and deployed:
@@ -81,6 +81,7 @@
 
   function startGame(variantId, pushHistory) {
     variant = VARIANTS[variantId];
+    BoardDraw.clear();
     // Each variant gets its own URL (#panicfish etc.) so the browser back
     // button returns to the picker.
     if (pushHistory && location.hash !== '#' + variantId) {
@@ -1044,6 +1045,7 @@
   /** ply === null returns to the live position. */
   function goToPly(ply) {
     if (!game) return;
+    BoardDraw.clear();
     const total = game.history().length;
     if (ply === null || ply >= total) {
       reviewPly = null;
@@ -1207,6 +1209,7 @@
       els.btnSound.textContent = soundLabel();
     });
     sound.preload();
+    BoardDraw.init(els.board, document.getElementById('drawings'));
 
     // Deep link: /#tiltfish opens straight into that game.
     applyLocation();

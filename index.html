@@ -16,8 +16,8 @@
   <!-- Bumped on every change, together with version.txt. The app compares the
        two at boot: query strings only bust the cache once this file itself is
        re-fetched, and browsers happily serve a stale index.html for hours. -->
-  <script>window.FISHTANK_VERSION = '56';</script>
-  <link rel="stylesheet" href="css/style.css?v=56" />
+  <script>window.FISHTANK_VERSION = '57';</script>
+  <link rel="stylesheet" href="css/style.css?v=57" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🐟</text></svg>" />
 </head>
 <body>
@@ -65,6 +65,8 @@
           <div id="board" class="board" role="grid" aria-label="Chess board"></div>
           <!-- Best-move arrows drawn over the board during analysis review. -->
           <svg id="arrows" class="arrows" viewBox="0 0 8 8" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <!-- Arrows and circles the player draws with the right button. -->
+          <svg id="drawings" class="arrows" viewBox="0 0 8 8" preserveAspectRatio="none" aria-hidden="true"></svg>
           <div id="promo" class="promo hidden"></div>
         </div>
         <div id="status" class="status" role="status" aria-live="polite"></div>
@@ -119,16 +121,17 @@
         ['vendor/chess.js',
          'https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js',
          'https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js'],
-        ['js/variants.js?v=56'],
-        ['js/engine.js?v=56'],
-        ['js/sound.js?v=56'],
-        ['js/analysis.js?v=56'],
-        ['js/maia-encode.js?v=56'],
-        ['js/maia.js?v=56'],
-        ['js/fish-art.js?v=56'],
-        ['js/fairy-engine.js?v=56'],
-        ['js/dragon.js?v=56'],
-        ['js/app.js?v=56'],
+        ['js/variants.js?v=57'],
+        ['js/engine.js?v=57'],
+        ['js/sound.js?v=57'],
+        ['js/analysis.js?v=57'],
+        ['js/maia-encode.js?v=57'],
+        ['js/maia.js?v=57'],
+        ['js/fish-art.js?v=57'],
+        ['js/fairy-engine.js?v=57'],
+        ['js/dragon.js?v=57'],
+        ['js/draw.js?v=57'],
+        ['js/app.js?v=57'],
       ]);
     })();
   </script>
